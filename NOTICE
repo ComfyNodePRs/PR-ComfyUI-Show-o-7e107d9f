@@ -1,0 +1,7 @@
+ComfyUI-Show-o
+Copyright (c) SUSSYEATING
+
+This repository includes and adapts Apache-2.0 licensed modeling code from:
+- NUS Show Lab — Show-o & Show-o2 (https://github.com/showlab/Show-o)
+
+Model checkpoints are distributed separately on Hugging Face under Apache-2.0.
